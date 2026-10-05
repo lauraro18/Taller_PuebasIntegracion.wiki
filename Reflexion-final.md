@@ -15,7 +15,7 @@ La **entrega (HTTP)** también tuvo su dificultad. El controlador funcionaba, pe
 | Fallos difíciles | Fáciles de simular (`doThrow`) | Difíciles | Difíciles |
 | Requisitos | Ninguno | Ninguno | Docker |
 
-Los mocks son lo mejor para probar reglas y casos de error. No reemplazan a H2 ni a la base real, porque no dicen nada sobre si el SQL funciona.
+Los mocks sirven mucho para probar reglas y casos de error, pero no reemplazan a H2 ni a la base real porque no dicen nada sobre si el SQL funciona.
 
 ## ¿Cómo mejorarías el diseño de `RegistryController` o `RegistryRepository`?
 
