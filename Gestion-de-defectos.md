@@ -10,6 +10,6 @@ El detalle completo, con evidencia, está en [`defectos.md`](https://github.com/
 
 ## Cómo se resolvió cada uno
 
-- **DEF-001:** se agregó un constructor vacío y un `setResult` a [`RegisterResponse`](https://github.com/lauraro18/Taller_PuebasIntegracion/blob/main/src/main/java/edu/unisabana/tyvs/registry/delivery/rest/RegisterResponse.java). Las 4 pruebas HTTP pasaron después del cambio. Es un buen ejemplo de un defecto que solo aparece en una prueba de sistema: el controlador funcionaba bien, el problema estaba en leer su respuesta del otro lado.
+- **DEF-001:** se agregó un constructor vacío y un `setResult` a [`RegisterResponse`](https://github.com/lauraro18/Taller_PuebasIntegracion/blob/main/src/main/java/edu/unisabana/tyvs/registry/delivery/rest/RegisterResponse.java). Las 4 pruebas HTTP pasaron después del cambio. Este defecto solo apareció en las pruebas de sistema: el controlador funcionaba bien, el problema estaba en leer su respuesta desde el cliente.
 - **DEF-002:** se subió `jacoco-maven-plugin` a 0.8.15 y se agregó `-Dnet.bytebuddy.experimental=true` a Surefire y Failsafe.
 - **DEF-003:** ahora la clase revisa `DockerClientFactory.instance().isDockerAvailable()` y se omite con `Assumptions.assumeTrue` si no hay Docker. Sigue abierto porque, para ejecutarla de verdad, el equipo necesita Docker Desktop.
