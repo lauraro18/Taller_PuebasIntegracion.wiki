@@ -44,7 +44,7 @@ doThrow(new RuntimeException("db unavailable"))
         .when(registryRepository).save(person);
 ```
 
-`shouldPropagateExceptionThrownByRepositoryOnSave` simula que la base se cae al guardar y verifica que la excepción llega con su mensaje original y que `save` sí se intentó una vez. Con una base real sería difícil provocar ese fallo a voluntad; con el mock es una línea.
+`shouldPropagateExceptionThrownByRepositoryOnSave` simula que la base se cae al guardar y verifica que la excepción llega con su mensaje original y que `save` sí se intentó una vez. Con una base real sería difícil provocar ese fallo, pero con el mock basta una línea.
 
 ## Resumen
 
