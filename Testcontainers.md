@@ -23,13 +23,13 @@ Esta consulta funciona en PostgreSQL y falla en H2:
 SELECT "name" FROM persons;
 ```
 
-**Por qué:** la tabla se crea sin comillas (`create table persons (... name varchar(120) ...)`). Cada motor guarda esos nombres sin comillas de forma distinta:
+La razón es que la tabla se crea sin comillas (`create table persons (... name varchar(120) ...)`). Cada motor guarda esos nombres sin comillas de forma distinta:
 
 | Motor | Cómo guarda `name` | ¿Encuentra `"name"`? |
 |---|---|---|
 | PostgreSQL | en minúsculas: `name` | Sí |
 | H2 (modo por defecto) | en mayúsculas: `NAME` | No: error *Column "name" not found* |
 
-Las comillas obligan a buscar el nombre exactamente como está escrito. En PostgreSQL coincide y en H2 no. Las pruebas con H2 nunca habrían mostrado esto. Por eso conviene probar también contra el motor real.
+Las comillas obligan a buscar el nombre exactamente como está escrito. En PostgreSQL coincide y en H2 no. Con solo pruebas en H2 no nos habríamos dado cuenta, por eso es útil probar también contra el motor real.
 
 > Esta divergencia está documentada aquí, pero no hay una prueba automática que la ejecute.
