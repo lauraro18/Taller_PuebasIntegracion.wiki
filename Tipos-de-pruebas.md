@@ -19,4 +19,4 @@ Además se usan dos técnicas que cubren huecos de las anteriores:
 - `*Test.java` → lo ejecuta Surefire en `mvn test`.
 - `*IT.java` → lo ejecuta Failsafe en `mvn verify`, después de empaquetar.
 
-Todas las pruebas siguen el patrón **AAA** (Arrange – Act – Assert) y tienen nombres que dicen qué esperan, por ejemplo `shouldReturnDuplicatedAndNeverSaveWhenPersonAlreadyExists`.
+Todas las pruebas siguen el patrón **AAA** (Arrange, Act, Assert) y tienen nombres que dicen qué esperan, por ejemplo `shouldReturnDuplicatedAndNeverSaveWhenPersonAlreadyExists`.
