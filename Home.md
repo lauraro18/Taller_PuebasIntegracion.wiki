@@ -1,6 +1,6 @@
-# Taller de Pruebas de Integración y de Sistema — Registro de Votantes
+# Taller de Pruebas de Integración y de Sistema: Registro de Votantes
 
-**Curso:** Testing y Validación de Software — Universidad de La Sabana
+**Curso:** Testing y Validación de Software, Universidad de La Sabana
 **Integrante:** Laura Sofia Rodriguez Gonzalez
 
 ## El dominio
