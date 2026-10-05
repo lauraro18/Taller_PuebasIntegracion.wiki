@@ -1,0 +1,15 @@
+**Pruebas de integración y sistema**
+
+- [[Inicio|Home]]
+- [[Tipos de pruebas]]
+- [[Arquitectura limpia]]
+- [[Pruebas de integración|Pruebas de integracion]]
+- [[Pruebas con Mockito]]
+- [[Pruebas de sistema (HTTP)|Pruebas de sistema HTTP]]
+- [[Testcontainers]]
+- [[Contract testing con Pact]]
+- [[Resultados y cobertura]]
+- [[Matriz de pruebas]]
+- [[Gestión de defectos|Gestion de defectos]]
+- [[Conclusiones técnicas|Conclusiones tecnicas]]
+- [[Reflexión final|Reflexion final]]
