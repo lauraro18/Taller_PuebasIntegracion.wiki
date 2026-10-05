@@ -28,4 +28,4 @@ Antes de cada prueba se ejecuta `delete from persons` (`@BeforeEach`), para que 
 | `shouldNotPersistPersonWithInvalidAge` | Persona `2004`, edad −5 | `register` | `INVALID_AGE` y no quedó guardada |
 | `shouldNotPersistDeceasedPerson` | Persona `2005`, 60 años, fallecida | `register` | `DEAD` y no quedó guardada |
 
-Son 5 pruebas, una por cada resultado de negocio. Lo importante es que no solo revisan el resultado que devuelve el caso de uso: también consultan la base (`existsById`, `findById`, `count`) para confirmar qué se guardó y qué no.
+Son 5 pruebas, una por cada resultado de negocio. Además de revisar el resultado que devuelve el caso de uso, también consultan la base (`existsById`, `findById`, `count`) para confirmar qué se guardó y qué no.
